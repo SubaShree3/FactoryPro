@@ -1,7 +1,7 @@
 # FactoryPro – Manufacturing Website
 
 ## Project Overview
-FactoryPro is a responsive manufacturing industry website developed using ReactJS, HTML5, CSS3 and JavaScript. The website is recreated based on a Figma design reference, focusing on professional UI design, structured layouts and user-friendly navigation.
+FactoryPro is a modern industrial business website developed using ReactJS, HTML5, CSS3 and JavaScript. Implemented reusable React components using props, state and hooks to build structured website sections and manage UI functionality. Translated Figma designs into functional web pages, focusing on clean layouts, interactive elements, consistent styling and smooth user navigation.
 
 ## Features
 - Professional manufacturing website design.
