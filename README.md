@@ -1,19 +1,25 @@
-# React + Vite
+# FactoryPro – Manufacturing Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Project Overview
+FactoryPro is a responsive manufacturing industry website developed using ReactJS, HTML5, CSS3 and JavaScript. The website is recreated based on a Figma design reference, focusing on professional UI design, structured layouts and user-friendly navigation.
 
-Currently, two official plugins are available:
+## Features
+- Professional manufacturing website design.
+- Responsive page layouts.
+- Reusable React components.
+- Interactive UI elements.
+- Structured sections for company information and services.
+- Consistent styling and user-friendly navigation.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Technologies Used
+- ReactJS
+- JavaScript
+- HTML5
+- CSS3
+- Visual Studio Code
 
-## React Compiler
+## Development
+The website was developed using ReactJS component-based architecture, incorporating props, state and hooks to manage components and UI functionality. The design was implemented using HTML and CSS with attention to layout consistency and responsiveness.
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
-
-Note: This will impact Vite dev & build performances.
-You can also try [the experimental native React Compiler support in plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md#rust-react-compiler) by using `compiler: true` in the plugin options instead of using the Babel plugin.
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Project Purpose
+To recreate a professional manufacturing website from a Figma reference while gaining practical experience in frontend development and responsive web design.
