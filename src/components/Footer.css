@@ -1,0 +1,156 @@
+.footer {
+  width: 100%;
+  padding: 45px 10% 25px;
+  box-sizing: border-box;
+  background: #222222;
+  color: #ffffff;
+  overflow: hidden;
+}
+
+.footer-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+  padding-bottom: 35px;
+}
+
+.footer-top h2 {
+  margin: 0 0 8px;
+  font-size: 23px;
+  font-weight: 400;
+  color: #ffffff;
+  text-align: left;
+  margin-left: 30px;
+}
+
+.footer-top p {
+  max-width: 450px;
+  margin: 0;
+  font-size: 9px;
+  line-height: 1.7;
+  color: #c0c0c0;
+  margin-left: 30px;
+}
+
+.footer-round-button {
+  width: 55px;
+  height: 55px;
+  flex-shrink: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  background: #ff9d00;
+  overflow: hidden;
+  text-decoration: none;
+  transform: translateX(-70px);
+}
+
+.footer-round-button img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  border-radius: 50%;
+}
+
+.footer-divider {
+  width: 100%;
+  height: 1px;
+  background: #363636;
+}
+
+.footer-content {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1.3fr;
+  gap: 35px;
+  padding: 35px 0;
+}
+
+.footer-logo {
+  display: block;
+  width: 160px;
+  max-height: 45px;
+  object-fit: contain;
+  object-position: left center;
+  margin-bottom: 12px;
+  margin-left: 30px;
+}
+
+.footer-about p {
+  margin: 0;
+  font-size: 9px;
+  line-height: 1.7;
+  color: #c0c0c0;
+  text-align: left;
+  margin-left: 30px;
+}
+
+.footer-contact p {
+  margin: 0;
+  font-size: 9px;
+  line-height: 1.7;
+  color: #c0c0c0;
+  text-align: left;
+}
+
+.footer-socials {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 15px;
+  margin-left: 30px;
+}
+
+.footer-socials a {
+  width: 22px;
+  height: 22px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.footer-socials img {
+  width: 15px;
+  height: 15px;
+  object-fit: contain;
+}
+
+.footer-column {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.footer-column h3 {
+  font-size: 10px;
+  font-weight: 500;
+  color: #ffffff;
+}
+
+.footer-column a {
+  color: #c0c0c0;
+  font-size: 9px;
+  text-decoration: none;
+}
+
+.footer-column a:hover {
+  color: #ff9d00;
+}
+
+.footer-bottom-divider {
+  margin-top: 0;
+}
+
+.footer-copyright {
+  margin: 25px 0 0;
+  text-align: center;
+  color: #c0c0c0;
+  font-size: 9px;
+}
+

@@ -1,0 +1,139 @@
+
+.blog {
+  width: 100%;
+  padding: 45px 10%;
+  box-sizing: border-box;
+  background: #ffffff;
+  font-family: Arial, sans-serif;
+}
+
+.blog-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+  margin-bottom: 35px;
+}
+
+.blog-title {
+  flex: 1;
+}
+
+.blog-label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 10px;
+  margin-left: 30px;
+}
+
+.blog-label img {
+  width: 10px;
+  height: 10px;
+  object-fit: contain;
+}
+
+.blog-label span {
+  font-size: 8px;
+  letter-spacing: 1px;
+  color: #222222;
+}
+
+.blog-title h2 {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 300;
+  line-height: 1.2;
+  color: #333333;
+  margin-left: 30px;
+}
+
+.blog-title h2 strong {
+  font-weight: 700;
+}
+
+.blog-heading p {
+  flex: 1;
+  max-width: 300px;
+  margin: 0 auto 0 0;
+  font-size: 9px;
+  line-height: 1.6;
+  color: #888888;
+  text-align: left;
+  transform: translateX(-100px);
+}
+
+/* Separate the two blog cards */
+.blog .blog-list {
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 275px)) !important;
+  column-gap: 40px !important;
+  row-gap: 30px;
+  justify-content: space-around;
+  align-items: start;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+/* Each card */
+.blog-card {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+}
+
+/* Blog images */
+.blog-image {
+  display: block;
+  width: 100%;
+  height: 172px;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 16px;
+  margin: 0 0 12px;
+  transform: translateX(-80px);
+}
+
+/* Blog title and arrow */
+.blog-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 10px;
+  width: 100%;
+}
+
+.blog-info h3 {
+  flex: 1;
+  min-width: 0;
+  margin: 0;
+  font-size: 10px;
+  font-weight: 400;
+  line-height: 1.5;
+  color: #222222;
+  transform: translateX(-70px);
+}
+
+.blog-info button {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 23px;
+  height: 23px;
+  padding: 0;
+  border: none;
+  border-radius: 5px;
+  background: #ff9800;
+  color: #ffffff;
+  font-size: 16px;
+  cursor: pointer;
+  transform: translateX(-80px);
+}
+
+.blog-info button:hover {
+  background: #222222;
+}

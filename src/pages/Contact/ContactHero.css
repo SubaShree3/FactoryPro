@@ -1,0 +1,232 @@
+.contact-hero {
+  position: relative;
+  width: 100%;
+  min-height: 400px;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  font-family: Arial, sans-serif;
+  color: #ffffff;
+  isolation: isolate;
+}
+
+.contact-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(0, 0, 0, 0.85),
+    rgba(0, 0, 0, 0.25)
+  );
+  z-index: 0;
+  pointer-events: none;
+}
+
+.contact-hero-container {
+  position: relative;
+  z-index: 1;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 25px;
+}
+
+.contact-navbar {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 25px;
+  padding: 25px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  position: relative;
+  z-index: 100;
+}
+
+.contact-logo {
+  display: block;
+  flex-shrink: 0;
+  background: transparent;
+}
+
+.contact-logo img {
+  display: block;
+  width: 145px;
+  height: auto;
+  margin-left: 100px;
+  background: transparent;
+}
+
+.contact-nav {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  margin-left: 20px;
+}
+
+.contact-nav a {
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 400;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: color 0.3s;
+}
+
+.contact-nav a:hover,
+.contact-nav a.contact-active {
+  color: #ff9800;
+}
+
+.contact-nav-dropdown {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.contact-nav-dropdown a {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.contact-nav-dropdown span {
+  font-size: 17px;
+  line-height: 1;
+  position: relative;
+  top: -2px;
+}
+
+.contact-phone {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-left: 0;
+  color: #ffffff;
+  font-size: 13px;
+  text-decoration: none;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.contact-phone img {
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
+}
+
+.contact-hero-content {
+  padding: 100px 0 110px;
+}
+
+.contact-hero .contact-hero-content h1 {
+  margin: 0 0 5px 100px;
+  color: #ffffff !important;
+  font-size: 48px;
+  font-weight: 400;
+  line-height: 1.2;
+  letter-spacing: -1px;
+  text-align: left;
+}
+
+.contact-hero .contact-hero-content h1 strong {
+  font-weight: 700;
+  color: #ffffff !important;
+}
+
+.contact-breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-left: 100px;
+  font-size: 13px;
+}
+
+.contact-breadcrumb a {
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.contact-breadcrumb a:hover {
+  color: #ff9800;
+}
+
+.contact-breadcrumb span {
+  color: #ffffff;
+}
+
+.contact-breadcrumb span:last-child {
+  color: #ff9800;
+}
+
+.contact-dropdown {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.contact-dropdown-btn {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 0;
+  border: none;
+  background: transparent;
+  color: #fff;
+  font-size: 13px;
+  font-family: inherit;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.contact-dropdown-btn:hover {
+  color: #ff9800;
+}
+
+.contact-dropdown-btn span {
+  font-size: 17px;
+  line-height: 1;
+  position: relative;
+  top: -2px;
+}
+
+.contact-dropdown-menu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 250px;
+  padding: 8px 0;
+  background: #fff;
+  border-radius: 5px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(10px);
+  transition: 0.3s;
+  z-index: 999;
+}
+
+.contact-dropdown:hover .contact-dropdown-menu,
+.contact-dropdown:focus-within .contact-dropdown-menu {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.contact-nav .contact-dropdown-menu a {
+  display: block;
+  padding: 12px 15px;
+  color: #222;
+  font-size: 13px;
+  text-decoration: none;
+  white-space: normal;
+}
+
+.contact-nav .contact-dropdown-menu a:hover {
+  background: #ff9800;
+  color: #fff;
+}
+
+.contact-navbar {
+  position: relative;
+  z-index: 100;
+}

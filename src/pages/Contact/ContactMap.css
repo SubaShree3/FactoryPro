@@ -1,0 +1,16 @@
+.contact-map {
+  width: 100%;
+  height: 600px;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background: #f7f7f7;
+}
+
+.contact-map img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}

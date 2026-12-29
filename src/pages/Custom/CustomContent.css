@@ -1,0 +1,293 @@
+.custom-content {
+  padding: 70px 0;
+  background: #fff;
+  font-family: Arial, sans-serif;
+}
+
+.custom-layout {
+  width: 80%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0;
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 35px;
+  box-sizing: border-box;
+}
+
+.custom-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 35px;
+}
+
+.services-box {
+  border: 1px solid #eee;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.services-box h3 {
+  margin: 0;
+  padding: 18px 20px;
+  background: #ff9800;
+  color: white;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.services-box a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 17px 15px;
+  border-bottom: 1px solid #eee;
+  color: #777;
+  font-size: 12px;
+  text-decoration: none;
+}
+
+.services-box a:last-child {
+  border-bottom: none;
+}
+
+.services-box a:hover {
+  color: #ff9800;
+}
+
+.help-box {
+  min-height: 290px;
+  background-size: cover;
+  background-position: center;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.help-overlay {
+  min-height: 290px;
+  box-sizing: border-box;
+  padding: 25px;
+  background: rgba(0, 0, 0, 0.65);
+  color: white;
+  text-align: left;
+}
+
+.help-overlay h3 {
+  margin: 16px 0 12px;
+  font-size: 27px;
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+.help-overlay h3 strong {
+  font-weight: 700;
+}
+
+.help-overlay p {
+  margin: 0 0 22px;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.help-contact {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 15px;
+  color: white;
+  font-size: 12px;
+  text-decoration: none;
+}
+
+.help-contact img {
+  width: 16px;
+  height: 16px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.custom-main {
+  min-width: 0;
+}
+
+.custom-main-image {
+  display: block;
+  width: 100%;
+  height: 410px;
+  object-fit: cover;
+  border-radius: 18px;
+  margin-bottom: 30px;
+}
+
+.custom-main > p {
+  margin: 0 0 20px;
+  color: #888;
+  font-size: 13px;
+  line-height: 1.9;
+  text-align: left;
+}
+
+.custom-main h2 {
+  margin: 25px 0 15px;
+  color: #222;
+  font-size: 32px;
+  font-weight: 400;
+}
+
+.custom-main h2 strong {
+  font-weight: 700;
+}
+
+.custom-features {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0 25px;
+  margin-top: 30px;
+}
+
+.custom-feature {
+  padding: 25px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.custom-feature img {
+  display: block;
+  width: 38px;
+  height: 38px;
+  object-fit: contain;
+  margin-left: 0;
+  margin-right: auto;
+  margin-bottom: 15px;
+}
+
+.custom-feature h4 {
+  margin: 0 0 12px;
+  color: #222;
+  font-size: 15px;
+  font-weight: 600;
+  text-align: left;
+}
+
+.custom-feature p {
+  margin: 0;
+  color: #888;
+  font-size: 12px;
+  line-height: 1.8;
+  text-align: left;
+}
+
+.planning-section {
+  margin-top: 40px;
+}
+
+.planning-section h2 {
+  margin: 0 0 15px;
+  text-align: left;
+}
+
+.planning-section > p {
+  margin: 0 0 22px;
+  color: #888;
+  font-size: 13px;
+  line-height: 1.8;
+  text-align: left;
+}
+
+.strategy-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px 20px;
+  margin-bottom: 28px;
+}
+
+.strategy-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #444;
+  font-size: 12px;
+}
+
+.strategy-item img {
+  width: 18px;
+  height: 18px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.planning-images {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+}
+
+.planning-images img {
+  display: block;
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+  border-radius: 18px;
+}
+
+.faq-section {
+  margin-top: 35px;
+}
+
+.faq-section h2 {
+  margin: 0 0 20px;
+  text-align: left;
+}
+
+.faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.faq-item {
+  overflow: hidden;
+  border: 1px solid #eee;
+  border-radius: 6px;
+  background: white;
+}
+
+.faq-item.active {
+  border-color: #ff9800;
+  background: #ff9800;
+}
+
+.faq-question {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  width: 100%;
+  padding: 12px 15px;
+  border: none;
+  background: transparent;
+  color: #222;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 500;
+  text-align: left;
+  cursor: pointer;
+}
+
+.faq-item.active .faq-question {
+  color: white;
+}
+
+.faq-arrow {
+  flex-shrink: 0;
+  font-size: 16px;
+  line-height: 1;
+}
+
+.faq-answer {
+  margin: 0;
+  padding: 0 15px 15px;
+  color: white;
+  font-size: 11px;
+  line-height: 1.7;
+}

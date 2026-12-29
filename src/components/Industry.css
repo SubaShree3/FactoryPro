@@ -1,0 +1,140 @@
+.industry {
+  width: 100%;
+  min-height: 480px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background-color: #222222;
+  color: #ffffff;
+  overflow: hidden;
+}
+
+.industry-content {
+  padding: 45px 40px 30px 55px;
+  box-sizing: border-box;
+}
+
+.industry-heading {
+  margin-bottom: 22px;
+}
+
+.industry-label {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin-bottom: 12px;
+}
+
+.industry-label img {
+  width: 12px;
+  height: 12px;
+  object-fit: contain;
+}
+
+.industry-label span {
+  font-size: 9px;
+  letter-spacing: 1px;
+  color: #ffffff;
+}
+
+.industry-heading h2 {
+  margin: 0;
+  font-size: 22px;
+  line-height: 1.25;
+  font-weight: 400;
+  color: #ffffff;
+  text-align: left;
+}
+
+.industry-heading h2 strong {
+  font-weight: 700;
+}
+
+.industry-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.industry-card {
+  min-height: 100px;
+  padding: 15px;
+  box-sizing: border-box;
+  border: 1px solid #373737;
+  border-radius: 18px;
+  background-color: #222222;
+}
+
+.industry-card:nth-child(2),
+.industry-card:nth-child(3) {
+  background-color: #373737;
+}
+
+.industry-card-icon {
+  display: block;
+  width: 22px;
+  height: 22px;
+  object-fit: contain;
+  margin-bottom: 10px;
+}
+
+.industry-card h3 {
+  margin: 0 0 7px;
+  font-size: 10px;
+  font-weight: 500;
+  color: #ffffff;
+}
+
+.industry-card p {
+  max-width: 190px;
+  margin: 0;
+  font-size: 8px;
+  line-height: 1.6;
+  color: #bcbcbc;
+}
+
+.industry-footer {
+  margin: 18px 0 0;
+  font-size: 8px;
+  color: #d0d0d0;
+}
+
+.industry-footer span {
+  color: #ff9800;
+  font-weight: 600;
+}
+
+.industry-image {
+  position: relative;
+  width: 100%;
+  min-height: 480px;
+}
+
+.industry-main-image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 480px;
+  object-fit: cover;
+}
+
+.industry-round-icon {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  transform: translate(-50%, -50%);
+  width: 54px;
+  height: 54px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: transparent;
+  border-radius: 50%;
+  z-index: 2;
+}
+
+.industry-round-icon img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
