@@ -4,7 +4,7 @@ import B9 from "../../assets/B9.jpg";
 import B10 from "../../assets/B10.jpg";
 import B11 from "../../assets/B11.jpg";
 import abt from "../../assets/abt.png";
-import p3 from "../../assets/p3.png";
+import P3 from "../../assets/P3.png";
 
 function Team() {
   const members = [
